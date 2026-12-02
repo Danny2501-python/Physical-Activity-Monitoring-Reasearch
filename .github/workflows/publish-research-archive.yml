@@ -1,0 +1,29 @@
+name: Publish original research archive
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/research-archive-recipe.json
+      - scripts/rebuild_research_archive.py
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-original-research-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Check out research files
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Reconstruct and verify original archive
+        run: python3 scripts/rebuild_research_archive.py --work-dir "$RUNNER_TEMP/research-archive"
+      - name: Publish verified archive to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/rebuild_research_archive.py --work-dir "$RUNNER_TEMP/research-archive" --publish --repository "$GITHUB_REPOSITORY" --target "$GITHUB_SHA"
+

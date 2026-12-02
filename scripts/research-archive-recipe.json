@@ -1,0 +1,1511 @@
+{
+  "version": 1,
+  "compression": {
+    "level": 6,
+    "wbits": -15,
+    "memLevel": 8,
+    "local_zlib": "1.3.2"
+  },
+  "dataset_urls": [
+    "https://archive.ics.uci.edu/static/public/231/pamap2%2Bphysical%2Bactivity%2Bmonitoring.zip",
+    "https://archive.ics.uci.edu/ml/machine-learning-databases/00231/PAMAP2_Dataset.zip"
+  ],
+  "dataset_files_sha256": {
+    "Protocol/subject108.dat": "81ce6b21b9c1e01dc02099c4f9387699547b08b28b387d09a56e0cb0a8af22fc",
+    "Protocol/subject109.dat": "5109d5cd8334769566b4ae602adf3e5f4bb7b9ee8ca678f0c481d333114b07c7",
+    "Protocol/subject107.dat": "a02195e9599eb249f79103912d27eb4f62d8a0f59e4763b0dd8250fee5f3f020",
+    "Protocol/subject106.dat": "0da1dda3fa56d75d6413fc9198949d3ebc2102d77574cb5fe0739674687609f2",
+    "Protocol/subject104.dat": "7eb272213cbfe11d9e466a2163b6c9c2ed8d2542fc6f08283fd1bf222cac8994",
+    "Protocol/subject105.dat": "7837cfede57fe45ec20d553c6c2b0c498ab324daae23bfd202c0ffea9f71a7f6",
+    "Protocol/subject101.dat": "80b3fffd089c236ae88098df3b906b8d3c67a858023fe4f75045d78612147266",
+    "Protocol/subject102.dat": "468f3c6ba3e6e961f383783665265afbcddbbd33a3a84bba0386b7d0d4e3c632",
+    "Protocol/subject103.dat": "5be64631d085e3efc700728395516da3512ff9de17dab30d253508441a98d3f0",
+    "Optional/subject108.dat": "e871b2e5692867f8655b69b769e866927739aa288b9da5cc9a15dc930f154336",
+    "Optional/subject109.dat": "a6a8f7521d63fe80bd7f203c5ee1256a2bc8b3772f028ae767256ec1d6a93930",
+    "Optional/subject106.dat": "50882fc519f01e8fe200a5a4373daff443e88624d7e8a2d31d759569823fb491",
+    "Optional/subject105.dat": "a7c4ccd8d7e8fe21abad8c111229649ec10ca9b353cc29fcc4986c2243301adc",
+    "Optional/subject101.dat": "a8b71371406001ae563acad1d7d946ceacd0afeb51b97bfb9a9cbad95c78e52c"
+  },
+  "archives": {
+    "nested": {
+      "name": "nested.zip",
+      "size": 688761729,
+      "sha256": "c236345972f1130967c587acf5ff2243c91f39618419b856a22f6fbc11d0da7a",
+      "entries": [
+        {
+          "name": "Dataset/",
+          "prefix": "UEsDBBQAAAAAAIWKkVUAAAAAAAAAAAAAAAAIACAARGF0YXNldC9VVA0AB0v6nWNL+p1jS/qdY3V4CwABBPdaAAAE91oAAA==",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "__MACOSX/._Dataset",
+          "prefix": "UEsDBBQACAAIAIWKkVUAAAAAAAAAANQAAAASACAAX19NQUNPU1gvLl9EYXRhc2V0VVQNAAdL+p1jS/qdY+f7nWN1eAsAAQT3WgAABPdaAAA=",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/DescriptionOfActivities.pdf",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACABnVHI/AAAAAAAAAADnZQAAIwAgAERhdGFzZXQvRGVzY3JpcHRpb25PZkFjdGl2aXRpZXMucGRmVVQNAAfiNMZOIOidY5q5l2N1eAsAAQT3WgAABPdaAAA=",
+          "size": 26087,
+          "compressed_size": 24836,
+          "sha256": "ad3f4375b70f6e6e4b3217db9f616ff1fde0a25655c3a520fd0cd3dc1e19f9c5",
+          "compressed_sha256": "bb16cfee4c0ccf2ccc5634c5d664b7edde07206806cccd40ae793c25d5b7f934",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/nested/Dataset/DescriptionOfActivities.pdf"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/._DescriptionOfActivities.pdf",
+          "prefix": "UEsHCCi+ciEEYQAA52UAAFBLAwQUAAgACABnVHI/AAAAAAAAAAAMAQAALgAgAF9fTUFDT1NYL0RhdGFzZXQvLl9EZXNjcmlwdGlvbk9mQWN0aXZpdGllcy5wZGZVVA0AB+I0xk4g6J1j5/udY3V4CwABBPdaAAAE91oAAA==",
+          "size": 268,
+          "compressed_size": 175,
+          "sha256": "199abd0ad4d088e00ac77798a5011f09f43f5891b9804cb61decb707ba55c68f",
+          "compressed_sha256": "719c77409de9d7b3e6599f12c00a1d804359733b03b31c94042b65e86933e795",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxLSAG8hl5GIgCjiEhQRAWWMcBIPZBU8IEFRdgYJBKzs/VSywoyEnVy0ksLiktTk1JSSxJVQ4Ihqq9AMQ2DAyiCHWFpYlFiXklmXmpDDN3Tk8GG3gsHmQmQ6G+gYGFsbWZsYVxYqqBsbVzRlF+bqq1uYWxmaWToZuupbGJo66JuYGlrqWZGZDrZGnsYmHsbOZsbs4AAA=="
+          }
+        },
+        {
+          "name": "Dataset/.DS_Store",
+          "prefix": "UEsHCE+UOhevAAAADAEAAFBLAwQUAAgACAAdipFVAAAAAAAAAAAEGAAAEQAgAERhdGFzZXQvLkRTX1N0b3JlVVQNAAeL+Z1jl/mdY4v5nWN1eAsAAQT3WgAABPdaAAA=",
+          "size": 6148,
+          "compressed_size": 307,
+          "sha256": "59a24c8be20a155337515a088369f13f53d57ed20be305094089f49b83ece619",
+          "compressed_sha256": "15d5e0fcc9bb849f811fd0200c180818598a2ce3065437710a5c0fe676fa4e54",
+          "method": 8,
+          "source": {
+            "compressed_base64": "7ZdPSsNAFIffi1mkCGWWdTdX6A3GkrorCr2AtgEtpCZIu+si3sBt3XgAN+7ditfQk4gZ56dOyQh1oS36Phg+yPySeWFg/hAR9+ZZl0gRUULOUYuCJGgNIi/Ab98o6JxOKM9Pu8Pwt4Qtw03uIZU0o4k/f+NiWtrA3u3lQSgzLdJ0lBcj2/f0ctNpXT/sh3PZWrnyzB/zztV2RBd1/6xu47qt1DVYXi1CGb+u+8f253iNXLZWzq9rsHz+zbkRBEH4Kdgp2d1sGYIgbCF2fdCwgStnRn8Ex947CtawgStnRi6CYziBFaxhA1fOWLQYlw/GyIwbCitYw+ZbvywI/4YdJ2X3//7X939BEP4wHKfDtEcfF4IGdq/VdTt+f4FWDwJ4FiNrt+KO91zDBq6c5SAgCJviFQ=="
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/._.DS_Store",
+          "prefix": "UEsHCNjmXnczAQAABBgAAFBLAwQUAAgACAAdipFVAAAAAAAAAAB4AAAAHAAgAF9fTUFDT1NYL0RhdGFzZXQvLl8uRFNfU3RvcmVVVA0AB4v5nWOX+Z1j5/udY3V4CwABBPdaAAAE91oAAA==",
+          "size": 120,
+          "compressed_size": 53,
+          "sha256": "2f380f4a3d05a8d90c2106f50da75064e9ce57a598599dc5404f8f69a0223aa9",
+          "compressed_sha256": "00e3bc4bc77697ff6841e46bf6d7824bf22ba36c599b0d970cf0e7b7cd096b31",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwGxGxCD+BVAzABT4SDAgAM4hoQEQZkVMF3oAAA="
+          }
+        },
+        {
+          "name": "Dataset/DataCollectionProtocol.pdf",
+          "prefix": "UEsHCAuIwDg1AAAAeAAAAFBLAwQUAAgACACqYm8/AAAAAAAAAAAUrQAAIgAgAERhdGFzZXQvRGF0YUNvbGxlY3Rpb25Qcm90b2NvbC5wZGZVVA0AB0FZwk6vuZdjqbmXY3V4CwABBPdaAAAE91oAAA==",
+          "size": 44308,
+          "compressed_size": 42232,
+          "sha256": "8160247da55b1b89880474015d63c0f4a2caa9e79184bf8951b9adb961c163ea",
+          "compressed_sha256": "314ddc597a8ac39228197c762f816651f801944ca333a787223b662f31d4666c",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/nested/Dataset/DataCollectionProtocol.pdf"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/._DataCollectionProtocol.pdf",
+          "prefix": "UEsHCPseIEn4pAAAFK0AAFBLAwQUAAgACACqYm8/AAAAAAAAAAAMAQAALQAgAF9fTUFDT1NYL0RhdGFzZXQvLl9EYXRhQ29sbGVjdGlvblByb3RvY29sLnBkZlVUDQAHQVnCTq+5l2Pn+51jdXgLAAEE91oAAAT3WgAA",
+          "size": 268,
+          "compressed_size": 176,
+          "sha256": "84fa67e191461a1319b908cc10772bced751c674c9085041b3e0fe535fe998d5",
+          "compressed_sha256": "cb85831d32e1c59714d2b41b5baf88ad2c0c178a33e3082674c8cdff55e20013",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxLSAG8hl5GIgCjiEhQRAWWMcBIPZBU8IEFRdgYJBKzs/VSywoyEnVy0ksLiktTk1JSSxJVQ4Ihqq9AMQ2DAyiCHWFpYlFiXklmXmpDCt3Tk8GKToTFAgyk6FQ38DAwtjazNjCODHVwNjaOaMoPzfV2tzC2MzSydBN19LYxFHXxNzAUtfSzAzIdbI0drEwdjZzNjdnAAA="
+          }
+        },
+        {
+          "name": "Dataset/PerformedActivitiesSummary.pdf",
+          "prefix": "UEsHCCXtUk2wAAAADAEAAFBLAwQUAAgACAD8S3I/AAAAAAAAAADnSgAAJgAgAERhdGFzZXQvUGVyZm9ybWVkQWN0aXZpdGllc1N1bW1hcnkucGRmVVQNAAcNJsZOmLmXY+u4l2N1eAsAAQT3WgAABPdaAAA=",
+          "size": 19175,
+          "compressed_size": 18056,
+          "sha256": "e6404d197499a0b265126b4730258310031644fd066806efd3f73ec8d16d74a9",
+          "compressed_sha256": "7da865920d5ae7cf3246691ea645f0b546f556ed81eecf313b0fd1101ac9636b",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/nested/Dataset/PerformedActivitiesSummary.pdf"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/._PerformedActivitiesSummary.pdf",
+          "prefix": "UEsHCMo8A2aIRgAA50oAAFBLAwQUAAgACAD8S3I/AAAAAAAAAAAMAQAAMQAgAF9fTUFDT1NYL0RhdGFzZXQvLl9QZXJmb3JtZWRBY3Rpdml0aWVzU3VtbWFyeS5wZGZVVA0ABw0mxk6YuZdj5/udY3V4CwABBPdaAAAE91oAAA==",
+          "size": 268,
+          "compressed_size": 175,
+          "sha256": "ec6101d155753ba49dd5f3477da6a187617992c841a3b7254bf6378cf8eb42a0",
+          "compressed_sha256": "a90cb9865dfa2daddd038dcc87d684e771dd06d47af01cc7f72b205d1b28fd84",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxLSAG8hl5GIgCjiEhQRAWWMcBIPZBU8IEFRdgYJBKzs/VSywoyEnVy0ksLiktTk1JSSxJVQ4Ihqq9AMQ2DAyiCHWFpYlFiXklmXmpDK93TE8GKbp86KMeiC7UNzCwMLY2M7YwTkw1MLZ2zijKz021NrcwNrN0MnTTtTQ2cdQ1MTew1LU0MwNynSyNXSyMnc2czc0ZAA=="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/",
+          "prefix": "UEsHCOB5jWuvAAAADAEAAFBLAwQUAAAAAAAygpFVAAAAAAAAAAAAAAAAEQAgAERhdGFzZXQvUHJvdG9jb2wvVVQNAAeh651joeudY6HrnWN1eAsAAQT3WgAABPdaAAA=",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/._Protocol",
+          "prefix": "UEsDBBQACAAIADKCkVUAAAAAAAAAANQAAAAbACAAX19NQUNPU1gvRGF0YXNldC8uX1Byb3RvY29sVVQNAAeh651joeudY+f7nWN1eAsAAQT3WgAABPdaAAA=",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Optional/",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAAAAADMrXtVAAAAAAAAAAAAAAAAEQAgAERhdGFzZXQvT3B0aW9uYWwvVVQNAAex2oNjpAqFY7Hag2N1eAsAAQT3WgAABPdaAAA=",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/._Optional",
+          "prefix": "UEsDBBQACAAIAMyte1UAAAAAAAAAANQAAAAbACAAX19NQUNPU1gvRGF0YXNldC8uX09wdGlvbmFsVVQNAAex2oNjpAqFY+f7nWN1eAsAAQT3WgAABPdaAAA=",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/subjectInformation.pdf",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACADAY28/AAAAAAAAAAC7RQAAHgAgAERhdGFzZXQvc3ViamVjdEluZm9ybWF0aW9uLnBkZlVUDQAHSFvCTg/rnWOhuZdjdXgLAAEE91oAAAT3WgAA",
+          "size": 17851,
+          "compressed_size": 16916,
+          "sha256": "f26ee309f1496c615855f91a184f9a7a2a688a852e53e363a6d1a6f4db070031",
+          "compressed_sha256": "3ac00c8ce8bedf303e754399986e61886ded076e9fbd02fc79f110d4ccb74ea9",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/nested/Dataset/subjectInformation.pdf"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/._subjectInformation.pdf",
+          "prefix": "UEsHCKd8tRwUQgAAu0UAAFBLAwQUAAgACADAY28/AAAAAAAAAAAMAQAAKQAgAF9fTUFDT1NYL0RhdGFzZXQvLl9zdWJqZWN0SW5mb3JtYXRpb24ucGRmVVQNAAdIW8JOD+udY+f7nWN1eAsAAQT3WgAABPdaAAA=",
+          "size": 268,
+          "compressed_size": 174,
+          "sha256": "bc4400766679e56a08cf3dee6d272c728c259bd5e02cfbe2feefb4e09374d463",
+          "compressed_sha256": "0c59830c3ac839c28a4f2f1d8d7a32e31d65ed58325a65d316ef0ec6d1ad7265",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxLSAG8hl5GIgCjiEhQRAWWMcBIPZBU8IEFRdgYJBKzs/VSywoyEnVy0ksLiktTk1JSSxJVQ4Ihqq9AMQ2DAyiCHWFpYlFiXklmXmpDPN3Tk8G21ldbgaiC/UNDCyMrc2MLYwTUw2MrZ0zivJzU63NLYzNLJ0M3XQtjU0cdU3MDSx1Lc3MgFwnS2MXC2NnM2dzcwYA"
+          }
+        },
+        {
+          "name": "Dataset/.ipynb_checkpoints/",
+          "prefix": "UEsHCMbj0NauAAAADAEAAFBLAwQUAAAAAAC9gI5VAAAAAAAAAAAAAAAAGwAgAERhdGFzZXQvLmlweW5iX2NoZWNrcG9pbnRzL1VUDQAHZvSZY5f5nWNm9JljdXgLAAEE91oAAAT3WgAA",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "Dataset/Report2_data_info.pdf",
+          "prefix": "UEsDBBQACAAIAOOJkVUAAAAAAAAAAHgAAQAdACAARGF0YXNldC9SZXBvcnQyX2RhdGFfaW5mby5wZGZVVA0ABxr5nWNc+p1jS/qdY3V4CwABBPdaAAAE91oAAA==",
+          "size": 65656,
+          "compressed_size": 57865,
+          "sha256": "ec6b62e1511fa512d4949b8edc565e37c1594276cea1c5ecc20f5fef2567d015",
+          "compressed_sha256": "3d9845d38ad825aab5bc7bd8c47238b7263aa28da00deae5c9e934df3e03ec7a",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/nested/Dataset/Report2_data_info.pdf"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/._Report2_data_info.pdf",
+          "prefix": "UEsHCEAplJMJ4gAAeAABAFBLAwQUAAgACADjiZFVAAAAAAAAAABNAQAAKAAgAF9fTUFDT1NYL0RhdGFzZXQvLl9SZXBvcnQyX2RhdGFfaW5mby5wZGZVVA0ABxr5nWNc+p1j5/udY3V4CwABBPdaAAAE91oAAA==",
+          "size": 333,
+          "compressed_size": 205,
+          "sha256": "7d409cdd8e5fcdbeaf1fff6517b24ba180d0a6c8286087feec34fe27eb655d44",
+          "compressed_sha256": "61459edf35927e0bbbfb57fbbc0f313c9dd517901b0ff71eebb3565c2762340c",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGzEwMEoDaSCf0ZeBKOAYEhIEYYF1fADiWDQlzFBxAQYGqeT8XL3EgoKcVL2cxOKS0uLUlJTEklTlgGCoGSBCi4FBBaEuN7UkEagm0So+29fFsyQ1N7Q4tSgkMb0YrB6olkGZgUEUob6wNLEoMa8kMy+VQern3GSQqqSSPDYwXZCTWVxiYLCAA2obIwOStUiAs1DfwMDCyNrM2DIlzdIw0do3M7kovzg/rSSmwsggPL8oxZoBAA=="
+          }
+        },
+        {
+          "name": "Dataset/TrivisioColibriwirelessBrochure.pdf",
+          "prefix": "UEsHCMG6Mp7NAAAATQEAAFBLAwQUAAgACABHfpFVAAAAAAAAAAC40AMAKwAgAERhdGFzZXQvVHJpdmlzaW9Db2xpYnJpd2lyZWxlc3NCcm9jaHVyZS5wZGZVVA0ABzflnWPO9J1j6OudY3V4CwABBPdaAAAE91oAAA==",
+          "size": 250040,
+          "compressed_size": 225755,
+          "sha256": "f0e006dc4d4b66d69bc337a7a306b47cf86e55a33702b71cd05f1880b77857f5",
+          "compressed_sha256": "68f7b2b47dca2d1dd18028adc6ed4e04aab6c66d1e915f320376027883177463",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/nested/Dataset/TrivisioColibriwirelessBrochure.pdf"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/._TrivisioColibriwirelessBrochure.pdf",
+          "prefix": "UEsHCL+fbS7bcQMAuNADAFBLAwQUAAgACABHfpFVAAAAAAAAAADSAQAANgAgAF9fTUFDT1NYL0RhdGFzZXQvLl9Ucml2aXNpb0NvbGlicml3aXJlbGVzc0Jyb2NodXJlLnBkZlVUDQAHN+WdY870nWPn+51jdXgLAAEE91oAAAT3WgAA",
+          "size": 466,
+          "compressed_size": 275,
+          "sha256": "dae43dbacc0b96daf175a3d8aec7d6c55ab5e1e788ca3a704d9827f7b814b783",
+          "compressed_sha256": "b23cf90e3834695e3319be8346ba9108a074659e600285c3eb2afef8c960c85a",
+          "method": 8,
+          "source": {
+            "compressed_base64": "rZC7TsNQDIadIMRtYYE5C2NuJQHSsOTSSAwRCCKBxBCdJoYcNWnSc07LmzAjVl6EiYEn4pRGIHViwJL925b9Dx9sHm6BCpCSQru80e60PpY72JE5AFBepMpZ+YQ/RZBl16vu++Nd6u7aibrawwfAUdE2Bum6Go0GBSmJIMNJGl8IbG4rZJiwtuFLr2dZzgEOfu9nc8LIVNApwrirKReW9aqo+X5aCdHxoWkiF/qkNuSHSRvyiNy8ihMzY3RBOW1/mjxqazpmNH+iDGvkPA9ZW1RzhkZXPvy33/befU9H6WlsrNF5m5mWdWb7J8deia5j+VElIaDv2mESJKNYdyLvVHdiL9QDL4l0O3KcIA6ikTuw4Qs="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/.DS_Store",
+          "prefix": "UEsHCBnYfbwTAQAA0gEAAFBLAwQUAAgACADOgpFVAAAAAAAAAAAEGAAAGgAgAERhdGFzZXQvUHJvdG9jb2wvLkRTX1N0b3JlVVQNAAfE7J1jl/mdY8TsnWN1eAsAAQT3WgAABPdaAAA=",
+          "size": 6148,
+          "compressed_size": 178,
+          "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+          "compressed_sha256": "985ffe15a7f20dab4f5b65e735763836faa02910f5487d48a07577f1d4b4a2d5",
+          "method": 8,
+          "source": {
+            "compressed_base64": "7Zg7DsIwEERnjQtLNC4p3XAAbmBFyQm4AAVXoPfRIdoRshRSUCWCeZL1Vop/aRxPANjwuF+ADCDBjTM+ktgWhK42ziGEEEKIfWOudNx2G0KIHTKfD4WudHMbnwc6dmMyXehKN7exX6AjnehMF7rSzc1Dyxg+jCsbE4oxhVih61evLMTfcHDl+fs/YTX/CyF+GIvjdRzwDgTLDq926+qG9UtA8J+Fp25soSvd3LoICLEVTw=="
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._.DS_Store",
+          "prefix": "UEsHCGoAiG2yAAAABBgAAFBLAwQUAAgACADOgpFVAAAAAAAAAAB4AAAAJQAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl8uRFNfU3RvcmVVVA0AB8TsnWOX+Z1j5/udY3V4CwABBPdaAAAE91oAAA==",
+          "size": 120,
+          "compressed_size": 53,
+          "sha256": "2f380f4a3d05a8d90c2106f50da75064e9ce57a598599dc5404f8f69a0223aa9",
+          "compressed_sha256": "00e3bc4bc77697ff6841e46bf6d7824bf22ba36c599b0d970cf0e7b7cd096b31",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwGxGxCD+BVAzABT4SDAgAM4hoQEQZkVMF3oAAA="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/subject108.dat",
+          "prefix": "UEsHCAuIwDg1AAAAeAAAAFBLAwQUAAgACAAWbSpAAAAAAAAAAABFeFMLHwAgAERhdGFzZXQvUHJvdG9jb2wvc3ViamVjdDEwOC5kYXRVVA0AB9w/DE93651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 190019653,
+          "compressed_size": 76156920,
+          "sha256": "81ce6b21b9c1e01dc02099c4f9387699547b08b28b387d09a56e0cb0a8af22fc",
+          "compressed_sha256": "1e4a82213d3a73de82891ef8199c87067c60b576646b26dc0cb0f0212e80e9ca",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject108.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._subject108.dat",
+          "prefix": "UEsHCKrehAL4D4oERXhTC1BLAwQUAAgACAAWbSpAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl9zdWJqZWN0MTA4LmRhdFVUDQAH3D8MT3frnWP3+51jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/subject109.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACAAgbSpAAAAAAAAAAADEXzsAHwAgAERhdGFzZXQvUHJvdG9jb2wvc3ViamVjdDEwOS5kYXRVVA0AB+0/DE93651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 3891140,
+          "compressed_size": 1648171,
+          "sha256": "5109d5cd8334769566b4ae602adf3e5f4bb7b9ee8ca678f0c481d333114b07c7",
+          "compressed_sha256": "6947a373c5d99e154d0d9e1a782b705069172bf33b1a4d6af72ef79364da8e03",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject109.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._subject109.dat",
+          "prefix": "UEsHCCwGvRgrJhkAxF87AFBLAwQUAAgACAAgbSpAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl9zdWJqZWN0MTA5LmRhdFVUDQAH7T8MT3frnWP3+51jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/subject107.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACAD0bCpAAAAAAAAAAAAkFrEIHwAgAERhdGFzZXQvUHJvdG9jb2wvc3ViamVjdDEwNy5kYXRVVA0AB50/DE93651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 145823268,
+          "compressed_size": 58663173,
+          "sha256": "a02195e9599eb249f79103912d27eb4f62d8a0f59e4763b0dd8250fee5f3f020",
+          "compressed_sha256": "e1edf4812d3d2bf6b635a2092b471d584807445f0e26bbd546108a84e6730805",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject107.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._subject107.dat",
+          "prefix": "UEsHCDK/KfQFIX8DJBaxCFBLAwQUAAgACAD0bCpAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl9zdWJqZWN0MTA3LmRhdFVUDQAHnT8MT3frnWMD/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/subject106.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACADXbCpAAAAAAAAAAABpfgcKHwAgAERhdGFzZXQvUHJvdG9jb2wvc3ViamVjdDEwNi5kYXRVVA0AB2Y/DE92651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 168263273,
+          "compressed_size": 68104526,
+          "sha256": "0da1dda3fa56d75d6413fc9198949d3ebc2102d77574cb5fe0739674687609f2",
+          "compressed_sha256": "5008c450ac38389f7b0b285544fb31780ead375861c819881788949c5c22c92b",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject106.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._subject106.dat",
+          "prefix": "UEsHCMIAtmBOMQ8EaX4HClBLAwQUAAgACADXbCpAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl9zdWJqZWN0MTA2LmRhdFVUDQAHZj8MT3brnWMR/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/subject104.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACACdbCpAAAAAAAAAAADaECIJHwAgAERhdGFzZXQvUHJvdG9jb2wvc3ViamVjdDEwNC5kYXRVVA0AB/s+DE91651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 153227482,
+          "compressed_size": 61698771,
+          "sha256": "7eb272213cbfe11d9e466a2163b6c9c2ed8d2542fc6f08283fd1bf222cac8994",
+          "compressed_sha256": "bd109b0739098607b559aa0c5d45476ebbb185440184596cf57e59ad07fcdfbf",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject104.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._subject104.dat",
+          "prefix": "UEsHCACDIzfTcq0D2hAiCVBLAwQUAAgACACdbCpAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl9zdWJqZWN0MTA0LmRhdFVUDQAH+z4MT3XrnWMe/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/subject105.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACAC8bCpAAAAAAAAAAAAfk1sKHwAgAERhdGFzZXQvUHJvdG9jb2wvc3ViamVjdDEwNS5kYXRVVA0ABzU/DE92651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 173773599,
+          "compressed_size": 70886442,
+          "sha256": "7837cfede57fe45ec20d553c6c2b0c498ab324daae23bfd202c0ffea9f71a7f6",
+          "compressed_sha256": "dd45bba7fa0bc8b1259f30aa05b71c2a57ed9d4124ae6ca48a412e73d8a99d44",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject105.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._subject105.dat",
+          "prefix": "UEsHCF+hr/wqpDkEH5NbClBLAwQUAAgACAC8bCpAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl9zdWJqZWN0MTA1LmRhdFVUDQAHNT8MT3brnWMt/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/subject101.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACAAybCpAAAAAAAAAAADrJXIIHwAgAERhdGFzZXQvUHJvdG9jb2wvc3ViamVjdDEwMS5kYXRVVA0ABzE+DE90651jZguaY3V4CwABBPdaAAAE91oAAA==",
+          "size": 141698539,
+          "compressed_size": 54393129,
+          "sha256": "80b3fffd089c236ae88098df3b906b8d3c67a858023fe4f75045d78612147266",
+          "compressed_sha256": "8b0ffb67cdbb15406fcce1fd80615675f1b57d415611f803109ab64a9098e004",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject101.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._subject101.dat",
+          "prefix": "UEsHCApnKw8p+T0D6yVyCFBLAwQUAAgACAAybCpAAAAAAAAAAADNAQAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl9zdWJqZWN0MTAxLmRhdFVUDQAHMT4MT3TrnWM4/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 461,
+          "compressed_size": 315,
+          "sha256": "effe63f48b82a0465740adb2518c0d2efefa415f5d6f66022203470b757a4123",
+          "compressed_sha256": "9884a7e48cf92dcc7ec3332e9b8730459eb01005debf7f93bc65ff42c36fc0f6",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGzEwMM4G0kA+41kGooBjSEgQhAXW8QGI76IpYYaKT2RgUErOz9VLLCjISdXzSSzNS84ITi0qy0xOLdbzL0jNC88syYCa1QgkBBgYpBDqcxKLS0qLU1NSEktSlQOCoeqAZjLYMDCIItQVliYWJeaVZOalMiQV5GQWlxgYXGZkYmZhZQsvSy0qzszPCylILMmIFxBIKs1LyUnNTEkFqk7LTC0SYIgXUNQPriwuSc3VdwQalpmcWAJUX6wfklpR4pqSWQKyIl5ACGEZTIKDX1xG3zAU6ihGqMfZ0QIiK417VjKIEb1KjRVEF+obGCQbWpsZWxgnphoYWztnFOXnplqbWxibWToZuulaGps46pqYG1jqWpqZAblOlsYuFsbOZs7m5gwA"
+          }
+        },
+        {
+          "name": "Dataset/Protocol/subject102.dat",
+          "prefix": "UEsHCBuUf3c7AQAAzQEAAFBLAwQUAAgACABYbCpAAAAAAAAAAAA+5lsMHwAgAERhdGFzZXQvUHJvdG9jb2wvc3ViamVjdDEwMi5kYXRVVA0AB3k+DE90651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 207349310,
+          "compressed_size": 83937594,
+          "sha256": "468f3c6ba3e6e961f383783665265afbcddbbd33a3a84bba0386b7d0d4e3c632",
+          "compressed_sha256": "f2e7331f842c6e2a8a1bbd4cf37c2e0edace7cfd0c9c4099ee2f3cb2433a378b",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject102.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._subject102.dat",
+          "prefix": "UEsHCOCWjAM6yQAFPuZbDFBLAwQUAAgACABYbCpAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl9zdWJqZWN0MTAyLmRhdFVUDQAHeT4MT3TrnWNJ/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Protocol/subject103.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACAB0bCpAAAAAAAAAAADEcwYHHwAgAERhdGFzZXQvUHJvdG9jb2wvc3ViamVjdDEwMy5kYXRVVA0AB6w+DE91651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 117863364,
+          "compressed_size": 47226623,
+          "sha256": "5be64631d085e3efc700728395516da3512ff9de17dab30d253508441a98d3f0",
+          "compressed_sha256": "5027970061fdeb1230330cfec57d6c6f25c100061d8682e3fc586a3b77a095b7",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject103.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Protocol/._subject103.dat",
+          "prefix": "UEsHCN0MeD7/ntACxHMGB1BLAwQUAAgACAB0bCpAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvUHJvdG9jb2wvLl9zdWJqZWN0MTAzLmRhdFVUDQAHrD4MT3XrnWNS/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Optional/subject108.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACADIaypAAAAAAAAAAAB6JRcFHwAgAERhdGFzZXQvT3B0aW9uYWwvc3ViamVjdDEwOC5kYXRVVA0AB2g9DE9/651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 85403002,
+          "compressed_size": 33138705,
+          "sha256": "e871b2e5692867f8655b69b769e866927739aa288b9da5cc9a15dc930f154336",
+          "compressed_sha256": "b299218e7acdd2d291551392f226612fe78cc2aa244572c94f5d3df9afd10775",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject108.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Optional/._subject108.dat",
+          "prefix": "UEsHCEL+ZToRqPkBeiUXBVBLAwQUAAgACADIaypAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvT3B0aW9uYWwvLl9zdWJqZWN0MTA4LmRhdFVUDQAHaD0MT3/rnWNZ/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Optional/subject109.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACADZaypAAAAAAAAAAAABW2YFHwAgAERhdGFzZXQvT3B0aW9uYWwvc3ViamVjdDEwOS5kYXRVVA0AB4s9DE9/651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 90594049,
+          "compressed_size": 35623789,
+          "sha256": "a6a8f7521d63fe80bd7f203c5ee1256a2bc8b3772f028ae767256ec1d6a93930",
+          "compressed_sha256": "09fbf0cf1c8f48e5587191c60482168083367e07cfcb31618342da1dfdaa66be",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject109.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Optional/._subject109.dat",
+          "prefix": "UEsHCDQsUpptkx8CAVtmBVBLAwQUAAgACADZaypAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvT3B0aW9uYWwvLl9zdWJqZWN0MTA5LmRhdFVUDQAHiz0MT3/rnWNh/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Optional/subject106.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACAC1aypAAAAAAAAAAABaV6EDHwAgAERhdGFzZXQvT3B0aW9uYWwvc3ViamVjdDEwNi5kYXRVVA0AB0Y9DE9/651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 60905306,
+          "compressed_size": 23716754,
+          "sha256": "50882fc519f01e8fe200a5a4373daff443e88624d7e8a2d31d759569823fb491",
+          "compressed_sha256": "426d26c6e198448225575e4cb8e541036343d50e6a7758fd0717c98a802d6e43",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject106.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Optional/._subject106.dat",
+          "prefix": "UEsHCLoSzduS42kBWlehA1BLAwQUAAgACAC1aypAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvT3B0aW9uYWwvLl9zdWJqZWN0MTA2LmRhdFVUDQAHRj0MT3/rnWNm/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Optional/subject105.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACACkaypAAAAAAAAAAABAl1IEHwAgAERhdGFzZXQvT3B0aW9uYWwvc3ViamVjdDEwNS5kYXRVVA0AByU9DE+A651jsdqDY3V4CwABBPdaAAAE91oAAA==",
+          "size": 72521536,
+          "compressed_size": 27931294,
+          "sha256": "a7c4ccd8d7e8fe21abad8c111229649ec10ca9b353cc29fcc4986c2243301adc",
+          "compressed_sha256": "b0386c6e929740b3e218e3811553e9698cd60fd81a1404edf9d10315e05a7c53",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject105.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Optional/._subject105.dat",
+          "prefix": "UEsHCD0+IGGeMqoBQJdSBFBLAwQUAAgACACkaypAAAAAAAAAAADUAAAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvT3B0aW9uYWwvLl9zdWJqZWN0MTA1LmRhdFVUDQAHJT0MT4DrnWNr/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 212,
+          "compressed_size": 134,
+          "sha256": "37324df511302ebe07113502302bcf9c684a1af47f7b57d0a7d10f3f27d20010",
+          "compressed_sha256": "b8032537d16cc30bab745a58da8b26250515c933e931625313beeda3ef2be452",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWhtZmxhnJhqYGztnFGUn5tqbW5hbGbpZOima2ls4qhrYm5gqWtpZgbkOlkau1gYO5s5m5szAAA="
+          }
+        },
+        {
+          "name": "Dataset/Optional/subject101.dat",
+          "prefix": "UEsHCLSyLIWGAAAA1AAAAFBLAwQUAAgACACTaypAAAAAAAAAAAAxEjoHHwAgAERhdGFzZXQvT3B0aW9uYWwvc3ViamVjdDEwMS5kYXRVVA0ABwY9DE+A651jDAqFY3V4CwABBPdaAAAE91oAAA==",
+          "size": 121246257,
+          "compressed_size": 45222528,
+          "sha256": "a8b71371406001ae563acad1d7d946ceacd0afeb51b97bfb9a9cbad95c78e52c",
+          "compressed_sha256": "74ebb44d4998d61208290787e1c14ec9aa83a2f1dc56c16d89a561c1060d323b",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject101.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/Optional/._subject101.dat",
+          "prefix": "UEsHCAGr6JWACrICMRI6B1BLAwQUAAgACACTaypAAAAAAAAAAAAMAQAAKgAgAF9fTUFDT1NYL0RhdGFzZXQvT3B0aW9uYWwvLl9zdWJqZWN0MTAxLmRhdFVUDQAHBj0MT4DrnWN0/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 268,
+          "compressed_size": 175,
+          "sha256": "2bd54cf8b107c124b75aed7dfcadbb209be773802282b27669b2cf96edf2f66e",
+          "compressed_sha256": "c5d36f8dfc48b244fd82180259560c1384443c2ca747836873f1610e75d28eda",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxLSAG8hl5GIgCjiEhQRAWWMcBIPZBU8IEFRdgYJBKzs/VSywoyEnVy0ksLiktTk1JSSxJVQ4Ihqq9AMQ2DAyiCHWFpYlFiXklmXmpDDxcrckgRfXa8rIgulDfwMDC0NrM2MI4MdXA2No5oyg/N9Xa3MLYzNLJ0E3X0tjEUdfE3MBS19LMDMh1sjR2sTB2NnM2N2cAAA=="
+          }
+        },
+        {
+          "name": "Dataset/.ipynb_checkpoints/237779_DSRM Report 2-checkpoint.ipynb",
+          "prefix": "UEsHCGrznlWvAAAADAEAAFBLAwQUAAgACAB2sY5VAAAAAAAAAADW1AAAQAAgAERhdGFzZXQvLmlweW5iX2NoZWNrcG9pbnRzLzIzNzc3OV9EU1JNIFJlcG9ydCAyLWNoZWNrcG9pbnQuaXB5bmJVVA0AByFKmmMhSppjIUqaY3V4CwABBPdaAAAE91oAAA==",
+          "size": 54486,
+          "compressed_size": 11268,
+          "sha256": "591ecc1b8f6a6d31da9b2e5d52a2ae0c80ff566b1647592f01fa6b01115bcff3",
+          "compressed_sha256": "707051cba19ed40537352fff96b55b9410ae96b5fad9a0cd26683c5022e45bd8",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/nested/Dataset/.ipynb_checkpoints/237779_DSRM Report 2-checkpoint.ipynb"
+          }
+        },
+        {
+          "name": "__MACOSX/Dataset/.ipynb_checkpoints/._237779_DSRM Report 2-checkpoint.ipynb",
+          "prefix": "UEsHCOHVmsEELAAA1tQAAFBLAwQUAAgACAB2sY5VAAAAAAAAAACuAAAASwAgAF9fTUFDT1NYL0RhdGFzZXQvLmlweW5iX2NoZWNrcG9pbnRzLy5fMjM3Nzc5X0RTUk0gUmVwb3J0IDItY2hlY2twb2ludC5pcHluYlVUDQAHIUqaYyFKmmN0/J1jdXgLAAEE91oAAAT3WgAA",
+          "size": 174,
+          "compressed_size": 97,
+          "sha256": "b182838cedd94e7a9a6b9988d1e54e89ed526ef12859afc9222e3cd74e1ee1f4",
+          "compressed_sha256": "78f83424fb9eb6cf4d04a18249eb504e04ef1e30b025f9965f92f6d64e34ebdf",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwFxDRCD+OsYiAKOISFBUCZIxwwgFkNTwogQF03Oz9VLLCjISdUrLE0sSswrycxLZSjUNzCwMLI2M0yxTLRISrH2TczMsWYAAA=="
+          }
+        }
+      ],
+      "tail": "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"
+    },
+    "outer": {
+      "name": "Data Science Research Method.zip",
+      "size": 1412087627,
+      "sha256": "cff08cbf596403bc9ae7c807fa86ad7dad233ccb174abf3fadf4093f99365556",
+      "entries": [
+        {
+          "name": "Data Science Research Method/",
+          "prefix": "UEsDBBQAAAAAAFQjD1kAAAAAAAAAAAAAAAAdACAARGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC91eAsAAQT1AQAABBQAAABVVA0ABxAhvWYQIb1m42NGZw==",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "__MACOSX/._Data Science Research Method",
+          "prefix": "UEsDBBQACAAIAFQjD1kAAAAAAAAAAAAAAAAnACAAX19NQUNPU1gvLl9EYXRhIFNjaWVuY2UgUmVzZWFyY2ggTWV0aG9kdXgLAAEE9QEAAAQUAAAAVVQNAAcQIb1mECG9ZoR4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "d9e5f74372fe95bb84319d62699e1e1e03df9c6a4d2f62ca225807b5fd0d77da",
+          "compressed_sha256": "64bc27c0cd3db61c53b51661d14b2867ab8f3955a54fc161ee33b5dcff94fa08",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpqWYmaZmmIdnJiWWJRp7epobOLk5Gaoa2LobKRr4uRoqGvp4mSu6+rqaGZiaWLiZm5myQAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/.DS_Store",
+          "prefix": "UEsHCH8eM66HAAAA1AAAAFBLAwQUAAgACABYRYJdAAAAAAAAAAAAAAAAJgAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvLkRTX1N0b3JldXgLAAEE9QEAAAQUAAAAVVQNAAeYdw9rTemGZ5h3D2s=",
+          "size": 6148,
+          "compressed_size": 404,
+          "sha256": "84e8d7ce8b85fafdf58c981490fc403afac605931ce4c4abbe854868c0262692",
+          "compressed_sha256": "eae819bf863d5083e881fcf8dd74eca559a735cd598c2cf17677428827a544b9",
+          "method": 8,
+          "source": {
+            "compressed_base64": "7ZfLSsNAFEDvpNFOKGIWCl0OuC1YU5GKmxDrDzSiiyo1MUGDaaY0qVmUQtf6Q36J3+OkuZXU1IWrVp0Dl5PMKzNMmAcAEGvsHQHoAEAht6LBSihGCQWtiiDzNmLwIXHTeOiGq9uSbBjZ3FWhAw4kIgrzx12R8+YOwyBOms13olTUre0qrdIavbUfeWonTjKOLWfUy94uOQ/dxbPjXgV+2tf3znmUOEHkj+YVAs8XRW6ug8jjqcXHkRf3ChlUo1pfr08mRttosFarPW2wyanRbLDj1sl0qtH9g8Ozbv8pHET8Je88ITiKnS+jei2PyovvQ1f0EspZz/YoCnn0APPfGHahK1KHwGEkyjAwRNgwBhcGECw3JJFIJL8TXD1pbb3dkEgkG0i2PjC0iZ7lJpivoNVCHR3N0CZ6lptgOQWtoilaRzO0iZ7lxkWL4OWD4JcJ3lCIjmZo80dDlkj+DZVcerb/X3x//5dIJH8YonbsjgWfF4IS2V7LRNwtKsDyQQDTVCybbcX1QjpDm+hZbnkQkEjWxQc="
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/._.DS_Store",
+          "prefix": "UEsHCAlarVeUAQAABBgAAFBLAwQUAAgACABYRYJdAAAAAAAAAAAAAAAAMQAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvLl8uRFNfU3RvcmV1eAsAAQT1AQAABBQAAABVVA0AB5h3D2uEeA9rhHgPaw==",
+          "size": 212,
+          "compressed_size": 141,
+          "sha256": "e4c537d9675e4f40acbbac414f301e174e0678566429216ba3336daf069e6a5f",
+          "compressed_sha256": "14671c94397a03f3161af4384f2b9f8cb323f1a65654f077cfeb0be430953078",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8AMQNMhYMAAw7gGBISBGWCdMwAYhs0JYwIcdHk/Fy9xIKCnFS9wtLEosS8ksy8VIZCfQMDC2NrM9O0FDPL1BTr4MS0xKJMa1dHYxMnJzdDXRNDZyNdEydHQ11LFydzXVdXRzMTSxMTN3MzSwYA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/",
+          "prefix": "UEsHCPFp9KyNAAAA1AAAAFBLAwQUAAAAAACipNlcAAAAAAAAAAAAAAAAJQAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC91eAsAAQT1AQAABBQAAABVVA0ABwEvPWpTLz1qAS89ag==",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/._Dataset",
+          "prefix": "UEsDBBQACAAIAKKk2VwAAAAAAAAAAAAAAAAvACAAX19NQUNPU1gvRGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC8uX0RhdGFzZXR1eAsAAQT1AQAABBQAAABVVA0ABwEvPWpTLz1qhHgPaw==",
+          "size": 312,
+          "compressed_size": 178,
+          "sha256": "7c27200d9b874d0b71f0408face5c594bb664e9fb6b3de1fdb82da6b2cc0b2e3",
+          "compressed_sha256": "74ecd2fb5b4a81636d0220fea6fb8ec881d4f37ffab13a1500da4eb7384736be",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGzEwMLIBaSCf0YKBKOAYEhIEYYF1bAHiFjQlTFBxDwYG/uT8XL3EgoKcVL3cxOQciPwfILZhYBBFyBWWJhYl5pVk5qUyMDROv7rlnudf1/sL4jZPbr7CvJA4d6GDQn0DAwtjazOzpBTDlMQU6+DEtMSiTGs3ZxdLZwNjS10XR0cjXRMzcwtdRwtTS11jCxdTZyMLY0MDA1MGAA=="
+          }
+        },
+        {
+          "name": "Data Science Research Method/Report 2 Submit/",
+          "prefix": "UEsHCEIkIleyAAAAOAEAAFBLAwQUAAAAAABaLDxZAAAAAAAAAAAAAAAALQAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvUmVwb3J0IDIgU3VibWl0L3V4CwABBPUBAAAEFAAAAFVUDQAHDDP3Zgwz92YMM/dm",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/._Report 2 Submit",
+          "prefix": "UEsDBBQACAAIAFosPFkAAAAAAAAAAAAAAAA3ACAAX19NQUNPU1gvRGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC8uX1JlcG9ydCAyIFN1Ym1pdHV4CwABBPUBAAAEFAAAAFVUDQAHDDP3Zgwz92aEeA9r",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "75e770abeff0a2efb6c6a2c4f86a52816ff6d24b75ffca3e44d2c4f824e4705a",
+          "compressed_sha256": "2fd3cc496197771816fd33761016b67417eb4709ad38ede175454c514267a5ec",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYphmYWkdnJiWWJRpbWlh6ehmYGKha2xu6aZr4mjmrOvk6mip62LhamjiYmFqbmFqyQAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Report 2.pdf",
+          "prefix": "UEsHCFsdiT6HAAAA1AAAAFBLAwQUAAgACAD2MilYAAAAAAAAAAAAAAAAKQAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvUmVwb3J0IDIucGRmdXgLAAEE9QEAAAQUAAAAVVQNAAcAhJxl61vXau1p/WU=",
+          "size": 7384423,
+          "compressed_size": 5050289,
+          "sha256": "7670b41cd059dcac2d8c6640186ed386fcd47de58896e91ac31d61156096ce11",
+          "compressed_sha256": "bcd44ae5f0cb71db5512efce858fb619579ee370b5798db732afb9c62a54c9c2",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/outer/Data Science Research Method/Report 2.pdf"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/._Report 2.pdf",
+          "prefix": "UEsHCM2aApixD00AZ61wAFBLAwQUAAgACAD2MilYAAAAAAAAAAAAAAAANAAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvLl9SZXBvcnQgMi5wZGZ1eAsAAQT1AQAABBQAAABVVA0ABwCEnGXrW9dqhHgPaw==",
+          "size": 628,
+          "compressed_size": 369,
+          "sha256": "04c47741f4117364917f9e47cd1f31fb34e7686fc9cda24864c2530979e9ac25",
+          "compressed_sha256": "be8045c3972c936d8833d48623b0d57bcaff4baa0dfb9002e7760331cf4b4bfb",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGzEwMDkBaSCfqYSBKOAYEhIEYYF0MEoAcQyaEhaIOIMHAwN/cn6uXmJBQU6qXm5icg5YmjEBSJgyMGgiyaWWJKYkliRaZfu6eJak5rrkl+fl5CempKa4JJakgvRMBRKLGRhUcesJz0gtSnUrys8tBrnNAkjYMDCIItQXliYWJeaVZOYBzWu83RI2Y3aLM9s0dmmGIz+X6RPnd3SQVJCTWVxiYLCQ0djx6LLYA60hCzi4IFKMjFA1TGh6hGGaFjEyxQt4Z5SUFBRb6euXl5frlaUWleQXJOboAR2tnwINAv20zJxUfWNzgyTTJFOTVGNDC5OkFNNEs8SkFIMUY1Nzw2STNEtzvYKUtHgBFZympebBDeTgjkRzIjOaExsK9Q0MLIytzUzTUswsU1OsgxPTEosyrV0djU2cnNwMdU0MnY10TZwcDXUtXZzMdV1dHc1MLE1M3MzNLBkA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/.ipynb_checkpoints/",
+          "prefix": "UEsHCISzGztxAQAAdAIAAFBLAwQUAAAAAACaLJFYAAAAAAAAAAAAAAAAMAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvLmlweW5iX2NoZWNrcG9pbnRzL3V4CwABBPUBAAAEFAAAAFVUDQAHhP0eZip5hGaE/R5m",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/.DS_Store",
+          "prefix": "UEsDBBQACAAIAKSk2VwAAAAAAAAAAAAAAAAuACAARGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC9EYXRhc2V0Ly5EU19TdG9yZXV4CwABBPUBAAAEFAAAAFVUDQAHBS89aiQFDWsFLz1q",
+          "size": 6148,
+          "compressed_size": 489,
+          "sha256": "25e22a7e215e09534292a07d3406addbc74434c657d03be24a214c4875565b5c",
+          "compressed_sha256": "001d115070040eae52b158f089917079c2b6b67c1e65f7f1c31ca116d5ed6f21",
+          "method": 8,
+          "source": {
+            "compressed_base64": "7Zc/a9tAFMDfOWpybtqgoQV3O8hqqP+U4JBFdd1soaUK7ZAWV7KMLXLWCUuOB8fgrOmSNV36Abp0LGQN/QhZk08SKlkvWLUvkE42yf3g+Mm8dyffPaTTAQCp9pwigA4AFBJrj0EKxTZDBv0kamQ8hgAPLOBO0ODysRQKxQIRP7sU3oEPIbjp59cWghNZkLeKZkN0/Lj3i59H27KcjqjVbC7sOHZ5/SOX/X7+Wp7n3CnPb6fv+QvGOe+hG8XDqDWixu1+4ONYv22fu0FYKFyQzJL2aHmFrtBV+sVsi74ZWmEvqFrdvfjXbjRJ++basj+6zX5df/ZGeKHles3uuIPrNKOUz59czxH9quh5TrCXCtAszdb13GBQqpTyrFyuDPNssFkq5Nmr8sZwmKXP119ufajv844njpM1JwQX/+lUMb7J5vVvMaaC6WLsnJ4cynLSxTj7szZZ5Jk850556WLsnF5Ji3Fgdj0uvBaMdwbFQoKVoavz/RsKhWIBid8PDG2gR4kJxjNoLdVHRzO0gR4lJpiXQWtoitbRDG2gR4nxpUXw8EHwzgRPKERHM7TxX1NWKB4MS4n0eP9/e/v5X6FQ3GOIVjNrVbj9qBbvtSxqX286gPxDAHPjrTgHk1yGNtCjxOpDQKGYF38B"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/._.DS_Store",
+          "prefix": "UEsHCEXJjTvpAQAABBgAAFBLAwQUAAgACACkpNlcAAAAAAAAAAAAAAAAOQAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC8uXy5EU19TdG9yZXV4CwABBPUBAAAEFAAAAFVUDQAHBS89aiQFDWuEeA9r",
+          "size": 212,
+          "compressed_size": 141,
+          "sha256": "6aa646eef85810902b28ba70f269d72e328fbe40018d595e0550573becb349bf",
+          "compressed_sha256": "fcdc7e7534e114947246b59a341b896167f00f56c0a484489666410abbfa01ca",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8AMQNMhYMAAw7gGBISBGWCdMwAYhs0JYwIcdHk/Fy9xIKCnFS9wtLEosS8ksy8VIZCfQMDC2NrM7OkFMOUxBTr4MS0xKJMazdnF0tnA2NLXRdHRyNdEzNzC11HC1NLXWMLF1NnIwtjQwMDUwYA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/",
+          "prefix": "UEsHCGWb90GNAAAA1AAAAFBLAwQUAAAAAABUpRxZAAAAAAAAAAAAAAAALgAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC91eAsAAQT1AQAABBQAAABVVA0AB1Epz2aSKs9mUSnPZg==",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/._Protocol",
+          "prefix": "UEsDBBQACAAIAFSlHFkAAAAAAAAAAAAAAAA4ACAAX19NQUNPU1gvRGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC9EYXRhc2V0Ly5fUHJvdG9jb2x1eAsAAQT1AQAABBQAAABVVA0AB1Epz2aSKs9mhHgPaw==",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Optional/",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAAAAADMJXxVAAAAAAAAAAAAAAAALgAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC91eAsAAQT1AQAABBQAAABVVA0AB7Hag2OkCoVjIB+9Zg==",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/._Optional",
+          "prefix": "UEsDBBQACAAIAMwlfFUAAAAAAAAAAAAAAAA4ACAAX19NQUNPU1gvRGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC9EYXRhc2V0Ly5fT3B0aW9uYWx1eAsAAQT1AQAABBQAAABVVA0AB7Hag2OkCoVjhHgPaw==",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/.ipynb_checkpoints/",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAAAAAC9uI5VAAAAAAAAAAAAAAAAOAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC8uaXB5bmJfY2hlY2twb2ludHMvdXgLAAEE9QEAAAQUAAAAVVQNAAdm9Jljl/mdYyAfvWY=",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/._.ipynb_checkpoints",
+          "prefix": "UEsDBBQACAAIAL24jlUAAAAAAAAAAAAAAABCACAAX19NQUNPU1gvRGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC9EYXRhc2V0Ly5fLmlweW5iX2NoZWNrcG9pbnRzdXgLAAEE9QEAAAQUAAAAVVQNAAdm9Jljl/mdY4R4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Dataset.zip",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACACGIQ9ZAAAAAAAAAAAAAAAAMAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9EYXRhc2V0LnppcHV4CwABBPUBAAAEFAAAAFVUDQAHrR29ZhMfvWZgH71m",
+          "size": 688761729,
+          "compressed_size": 688965397,
+          "sha256": "c236345972f1130967c587acf5ff2243c91f39618419b856a22f6fbc11d0da7a",
+          "compressed_sha256": "a001645d4e9d337541822bfea1375b1fc82c9a2fe389e21bc3d8d4746ac19585",
+          "method": 8,
+          "source": {
+            "archive": "nested"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/._Dataset.zip",
+          "prefix": "UEsHCOANg5UVxxApgasNKVBLAwQUAAgACACGIQ9ZAAAAAAAAAAAAAAAAOwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC8uX0RhdGFzZXQuemlwdXgLAAEE9QEAAAQUAAAAVVQNAAetHb1mEx+9ZpF4D2s=",
+          "size": 679,
+          "compressed_size": 401,
+          "sha256": "b3fb0068a8fcdfae6cc0bbe996ccb754ddae8d26bf78f17788f99a7283688887",
+          "compressed_sha256": "7ebcdec2a3c9cd32f9a78c42672a5c75d3291583a5288639739313e72800f8c6",
+          "method": 8,
+          "source": {
+            "compressed_base64": "jVBNa9tAEB2pbb4KTSC0BHrxpYcc9G0rsp1ShEVoDyEQhzaX4k6ktb1Y0iq7K7c5FnLvKaHQU3toodf8hZKfkEt+SW5Z1w4tgoAHZvbtvPeGnYVHzxZBB9jFuLbXrR3WZjHpwbJKF0Av1anu+i+YK8KDg/0pmji0DZVfKpKH0z68BliNWWZiUaTEzDBO/9LaB1UaAJv/cURighJbo93ojSRZxD7mKcOEJBFKMvGcqXIF8OJ+z7sh4WSHs0xM3jZSZRvg6T/9cYkcc0lzNe/z9enbr99OOwvni8/hz81Pa77dq3FUpFRI2/6ueeGl//v84glbWplSmjbT6BXP+p3ph6b31vaGUhaiZVkx5mMUpiiFIJ9MjM1yZMWs5IIIy/U9x7H6NFW47tbtwPWtZPZDr+5Ar8+Tl05vrTv/xAIHCnNSMC6NYngiaIypgbGkYypPjIzlVDJO88HS4/eVrR5Utro4tmw78Nq+f5Q4CSbtLvaR0/ZOJ2p2bK9pRGHoGnV/KzDCoNE0vCBqdNzAc2y7Abc="
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/TrivisioColibriwirelessBrochure.pdf",
+          "prefix": "UEsHCJkEfD6RAQAApwIAAFBLAwQUAAgACABHtpFVAAAAAAAAAAAAAAAASAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Ucml2aXNpb0NvbGlicml3aXJlbGVzc0Jyb2NodXJlLnBkZnV4CwABBPUBAAAEFAAAAFVUDQAHN+WdY1lc12ogH71m",
+          "size": 250040,
+          "compressed_size": 225755,
+          "sha256": "f0e006dc4d4b66d69bc337a7a306b47cf86e55a33702b71cd05f1880b77857f5",
+          "compressed_sha256": "68f7b2b47dca2d1dd18028adc6ed4e04aab6c66d1e915f320376027883177463",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/outer/Data Science Research Method/Dataset/TrivisioColibriwirelessBrochure.pdf"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/._TrivisioColibriwirelessBrochure.pdf",
+          "prefix": "UEsHCL+fbS7bcQMAuNADAFBLAwQUAAgACABHtpFVAAAAAAAAAAAAAAAAUwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC8uX1RyaXZpc2lvQ29saWJyaXdpcmVsZXNzQnJvY2h1cmUucGRmdXgLAAEE9QEAAAQUAAAAVVQNAAc35Z1jWVzXapF4D2s=",
+          "size": 466,
+          "compressed_size": 274,
+          "sha256": "984e20aaf5a3fafd6827e56f0de03e3b4b1ae7a07736e551fa20bdad87050c8f",
+          "compressed_sha256": "64fec96b3aac0a7d6b1e8a26dea484298821cc4f4b9cd7aeffb41cf99054bee9",
+          "method": 8,
+          "source": {
+            "compressed_base64": "rVA9T4RAEB0wxq/GRmsaS9g9EITDBiEkFkTjkWhiQRbYk83Bwe3u6T+xNrb+ESsLf5GcRzS5ysJJZt6byZtXPNg+3gEVICGFdjXR7rShVjfY69sEUF567HflE/5UQZrerNn3x3uP+xsSdX2HD4CTom0M0nU1NRoqSUkkGc+S6FLS5rainMa8bcTK67kf5wBHv/rFknAyl2xOIe9qJiTGr4qaHSaVlJ0YI0SF1Ge10X8g1pAHKtB1FKOUs0cmWPtDsrCtWc5Z9sQ4rakQ2QVvi2rJqdGV0//22z24H9JRhjS2NtJ5WyCMXct3nLwclaT0J2RKOPPjMPJCbHl6FASmfuqcuXrg2p5uuZEdmq41wtiGLw=="
+          }
+        },
+        {
+          "name": "Data Science Research Method/Report 2 Submit/.DS_Store",
+          "prefix": "UEsHCFDDQk4SAQAA0gEAAFBLAwQUAAgACABlIClYAAAAAAAAAAAAAAAANgAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvUmVwb3J0IDIgU3VibWl0Ly5EU19TdG9yZXV4CwABBPUBAAAEFAAAAFVUDQAHDmOcZQ5jnGWJH71m",
+          "size": 6148,
+          "compressed_size": 178,
+          "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+          "compressed_sha256": "985ffe15a7f20dab4f5b65e735763836faa02910f5487d48a07577f1d4b4a2d5",
+          "method": 8,
+          "source": {
+            "compressed_base64": "7Zg7DsIwEERnjQtLNC4p3XAAbmBFyQm4AAVXoPfRIdoRshRSUCWCeZL1Vop/aRxPANjwuF+ADCDBjTM+ktgWhK42ziGEEEKIfWOudNx2G0KIHTKfD4WudHMbnwc6dmMyXehKN7exX6AjnehMF7rSzc1Dyxg+jCsbE4oxhVih61evLMTfcHDl+fs/YTX/CyF+GIvjdRzwDgTLDq926+qG9UtA8J+Fp25soSvd3LoICLEVTw=="
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Report 2 Submit/._.DS_Store",
+          "prefix": "UEsHCGoAiG2yAAAABBgAAFBLAwQUAAgACABlIClYAAAAAAAAAAAAAAAAQQAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvUmVwb3J0IDIgU3VibWl0Ly5fLkRTX1N0b3JldXgLAAEE9QEAAAQUAAAAVVQNAAcOY5xlDmOcZZF4D2s=",
+          "size": 212,
+          "compressed_size": 141,
+          "sha256": "77b147bd880054ec4da2b10abe3bbedbcbcf6f14909dda5c6c51811a22392878",
+          "compressed_sha256": "37f378a67e81bebc2466c869d37a12a2265d10958f837cc9b082dff8a2c54099",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8AMQNMhYMAAw7gGBISBGWCdMwAYhs0JYwIcdHk/Fy9xIKCnFS9wtLEosS8ksy8VIZCfQMDC2NrM7OkFMM0C0vr4MS0xKJMa0sLS0c3AxMLXWNzSzddE0czZ10nV0dLXRcLV0MTFwtTcwtTSwYA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Report 2 Submit/Report 2.pdf",
+          "prefix": "UEsHCNVqTjyNAAAA1AAAAFBLAwQUAAgACAD2KilYAAAAAAAAAAAAAAAAOQAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvUmVwb3J0IDIgU3VibWl0L1JlcG9ydCAyLnBkZnV4CwABBPUBAAAEFAAAAFVUDQAH8HWcZVlc12qJH71m",
+          "size": 7384423,
+          "compressed_size": 5050289,
+          "sha256": "7670b41cd059dcac2d8c6640186ed386fcd47de58896e91ac31d61156096ce11",
+          "compressed_sha256": "bcd44ae5f0cb71db5512efce858fb619579ee370b5798db732afb9c62a54c9c2",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/outer/Data Science Research Method/Report 2 Submit/Report 2.pdf"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Report 2 Submit/._Report 2.pdf",
+          "prefix": "UEsHCM2aApixD00AZ61wAFBLAwQUAAgACAD2KilYAAAAAAAAAAAAAAAARAAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvUmVwb3J0IDIgU3VibWl0Ly5fUmVwb3J0IDIucGRmdXgLAAEE9QEAAAQUAAAAVVQNAAfwdZxlWVzXapF4D2s=",
+          "size": 628,
+          "compressed_size": 369,
+          "sha256": "ab2de76349ab9d1cceca55f307836f3d80df88bee6ddd1b4bf03aa9545a61b67",
+          "compressed_sha256": "460b650db3d58006302cccff24aae28fcc6314b917f6f31f13e346ff725263f6",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGzEwMDkBaSCfqYSBKOAYEhIEYYF0MEoAcQyaEhaIOIMHAwN/cn6uXmJBQU6qXm5icg5YmjEBSJgyMGgiyaWWJKYkliRaZfu6eJak5rrkl+fl5CempKa4JJakgvRMBRKLGRhUcesJz0gtSnUrys8tBrnNAkjYMDCIItQXliYWJeaVZOYBzWu83RI2Y3aLM9s0dmmGIz+X6RPnd3SQVJCTWVxiYLCQ0djx6LLYA60hCzi4IFKMjFA1TGh6hGGaFjEyxQt4Z5SUFBRb6euXl5frlaUWleQXJOboAR2tnwINAv20zJxUfWNzgyTTJFOTVGNDC5OkFNNEs8SkFIMUY1Nzw2STNEtzvYKUtHgBFZympebBDeTgjkRzIjOaExsK9Q0MLIytzcySUgzTLCytgxPTEosyrS0tLB3dDEwsdI3NLd10TRzNnHWdXB0tdV0sXA1NXCxMzS1MLRkA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Report 2 Submit/Report 2.ipynb",
+          "prefix": "UEsHCKCwoatxAQAAdAIAAFBLAwQUAAgACACkKilYAAAAAAAAAAAAAAAAOwAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvUmVwb3J0IDIgU3VibWl0L1JlcG9ydCAyLmlweW5idXgLAAEE9QEAAAQUAAAAVVQNAAdUdZxlw1vXaokfvWY=",
+          "size": 9299877,
+          "compressed_size": 6104239,
+          "sha256": "20c09deb7de258efee31df53c18fcbc7de270b4c7c0b78e275aa4f497b7269b9",
+          "compressed_sha256": "0bb6ba4343a3b453f182bbd7131811070f201d6bddec95deb175821979c374fd",
+          "method": 8,
+          "source": {
+            "repository_file": "Report 2.ipynb"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Report 2 Submit/._Report 2.ipynb",
+          "prefix": "UEsHCLp1WPqvJF0ApeeNAFBLAwQUAAgACACkKilYAAAAAAAAAAAAAAAARgAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvUmVwb3J0IDIgU3VibWl0Ly5fUmVwb3J0IDIuaXB5bmJ1eAsAAQT1AQAABBQAAABVVA0AB1R1nGXDW9dqkngPaw==",
+          "size": 712,
+          "compressed_size": 388,
+          "sha256": "ec5bfc7a8f134ed800cbcba60c2b9507254f61837a46b6bf6b9120255f0f093d",
+          "compressed_sha256": "c3f7f52b0b185b171c66f66abd9c0727ebcdac74da1cc03a3fccb238961f9c0d",
+          "method": 8,
+          "source": {
+            "compressed_base64": "nVBNS8NAEJ3Ebz0oiCJ46aUHD+2mnyatIrGx6EGUtlQvoptkpcUkGzerIp4Uj14VwZMePIo/QqE/wJs/RLy5tS2WQKH4YGZ2583b2RkYmh0BGWATW5GtcmQ30kYzB2PCkgDynYjiLjegL+iVSql1aiqkOWGvoZLBVh7WASYt6sax7zsk7mLL+aWlA+EyAAtdHOHYxhznjjaNDU5cg555DsU2sQ3MSVNzK9wXQLS3ZqdGGCky6gbNv90ItwQw81d/fIIZ9njdE+9dfl5X7x+uC8N3I/Pw9v2M+ps9DNN36gFXlEcppb8/77HG1cvoeIuSpHaNHNJMd0RPkrw/5dY493MIOdTCTo0GPKcKIM+0qHdKGEce5cSk9Ah1VhKgEvEp49GkkkRiOzggHG0zyqlFnS4uXvfPPXPFbsuWOTsh+1PVHv3aXYJ/thmduAiNPRAa++MYKYqaymezpp04VLV8GR9iVs9rqqYXlbQaSy1qxVhazxZiq2u6FjPUtUTaUDOLakaDHw=="
+          }
+        },
+        {
+          "name": "Data Science Research Method/Report 2 Submit/.ipynb_checkpoints/",
+          "prefix": "UEsHCGurwKqEAQAAyAIAAFBLAwQUAAAAAABaLDxZAAAAAAAAAAAAAAAAQAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvUmVwb3J0IDIgU3VibWl0Ly5pcHluYl9jaGVja3BvaW50cy91eAsAAQT1AQAABBQAAABVVA0ABwwz92YMM/dmDDP3Zg==",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "Data Science Research Method/.ipynb_checkpoints/Report 2-checkpoint.ipynb",
+          "prefix": "UEsDBBQACAAIAJsskVgAAAAAAAAAAAAAAABJACAARGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC8uaXB5bmJfY2hlY2twb2ludHMvUmVwb3J0IDItY2hlY2twb2ludC5pcHluYnV4CwABBPUBAAAEFAAAAFVUDQAHh/0eZof9HmaH/R5m",
+          "size": 9276291,
+          "compressed_size": 6101657,
+          "sha256": "c7c249070995e3e0703b5ea6834cea1412c7eaba2733e00dafd6c85a6d49090d",
+          "compressed_sha256": "1fa74d1e872be1f5c1f6c3f51594f938723196983e99b4fa11a53050359eba71",
+          "method": 8,
+          "source": {
+            "repository_delta": "scripts/archive-deltas/c7c249070995e3e0703b5ea6834cea1412c7eaba2733e00dafd6c85a6d49090d.json"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/.ipynb_checkpoints/._Report 2-checkpoint.ipynb",
+          "prefix": "UEsHCMJEA7qZGl0Ag4uNAFBLAwQUAAgACACbLJFYAAAAAAAAAAAAAAAAVAAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvLmlweW5iX2NoZWNrcG9pbnRzLy5fUmVwb3J0IDItY2hlY2twb2ludC5pcHluYnV4CwABBPUBAAAEFAAAAFVUDQAHh/0eZof9HmaSeA9r",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "d9e5f74372fe95bb84319d62699e1e1e03df9c6a4d2f62ca225807b5fd0d77da",
+          "compressed_sha256": "64bc27c0cd3db61c53b51661d14b2867ab8f3955a54fc161ee33b5dcff94fa08",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpqWYmaZmmIdnJiWWJRp7epobOLk5Gaoa2LobKRr4uRoqGvp4mSu6+rqaGZiaWLiZm5myQAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/.DS_Store",
+          "prefix": "UEsHCH8eM66HAAAA1AAAAFBLAwQUAAgACADOupFVAAAAAAAAAAAAAAAANwAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uRFNfU3RvcmV1eAsAAQT1AQAABBQAAABVVA0AB8TsnWOX+Z1jIB+9Zg==",
+          "size": 6148,
+          "compressed_size": 178,
+          "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+          "compressed_sha256": "985ffe15a7f20dab4f5b65e735763836faa02910f5487d48a07577f1d4b4a2d5",
+          "method": 8,
+          "source": {
+            "compressed_base64": "7Zg7DsIwEERnjQtLNC4p3XAAbmBFyQm4AAVXoPfRIdoRshRSUCWCeZL1Vop/aRxPANjwuF+ADCDBjTM+ktgWhK42ziGEEEKIfWOudNx2G0KIHTKfD4WudHMbnwc6dmMyXehKN7exX6AjnehMF7rSzc1Dyxg+jCsbE4oxhVih61evLMTfcHDl+fs/YTX/CyF+GIvjdRzwDgTLDq926+qG9UtA8J+Fp25soSvd3LoICLEVTw=="
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._.DS_Store",
+          "prefix": "UEsHCGoAiG2yAAAABBgAAFBLAwQUAAgACADOupFVAAAAAAAAAAAAAAAAQgAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uXy5EU19TdG9yZXV4CwABBPUBAAAEFAAAAFVUDQAHxOydY5f5nWOSeA9r",
+          "size": 212,
+          "compressed_size": 141,
+          "sha256": "6aa646eef85810902b28ba70f269d72e328fbe40018d595e0550573becb349bf",
+          "compressed_sha256": "fcdc7e7534e114947246b59a341b896167f00f56c0a484489666410abbfa01ca",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8AMQNMhYMAAw7gGBISBGWCdMwAYhs0JYwIcdHk/Fy9xIKCnFS9wtLEosS8ksy8VIZCfQMDC2NrM7OkFMOUxBTr4MS0xKJMazdnF0tnA2NLXRdHRyNdEzNzC11HC1NLXWMLF1NnIwtjQwMDUwYA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/subject108.dat",
+          "prefix": "UEsHCGWb90GNAAAA1AAAAFBLAwQUAAgACAAWpSpAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9zdWJqZWN0MTA4LmRhdHV4CwABBPUBAAAEFAAAAFVUDQAH3D8MTwxV12ogH71m",
+          "size": 190019653,
+          "compressed_size": 76156920,
+          "sha256": "81ce6b21b9c1e01dc02099c4f9387699547b08b28b387d09a56e0cb0a8af22fc",
+          "compressed_sha256": "1e4a82213d3a73de82891ef8199c87067c60b576646b26dc0cb0f0212e80e9ca",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject108.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._subject108.dat",
+          "prefix": "UEsHCKrehAL4D4oERXhTC1BLAwQUAAgACAAWpSpAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX3N1YmplY3QxMDguZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAfcPwxPDFXXapx4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/subject109.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACAAgpSpAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9zdWJqZWN0MTA5LmRhdHV4CwABBPUBAAAEFAAAAFVUDQAH7T8MTwxV12ogH71m",
+          "size": 3891140,
+          "compressed_size": 1648171,
+          "sha256": "5109d5cd8334769566b4ae602adf3e5f4bb7b9ee8ca678f0c481d333114b07c7",
+          "compressed_sha256": "6947a373c5d99e154d0d9e1a782b705069172bf33b1a4d6af72ef79364da8e03",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject109.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._subject109.dat",
+          "prefix": "UEsHCCwGvRgrJhkAxF87AFBLAwQUAAgACAAgpSpAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX3N1YmplY3QxMDkuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAftPwxPDFXXap14D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/subject107.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACAD0pCpAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9zdWJqZWN0MTA3LmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHnT8MTwxV12ogH71m",
+          "size": 145823268,
+          "compressed_size": 58663173,
+          "sha256": "a02195e9599eb249f79103912d27eb4f62d8a0f59e4763b0dd8250fee5f3f020",
+          "compressed_sha256": "e1edf4812d3d2bf6b635a2092b471d584807445f0e26bbd546108a84e6730805",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject107.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._subject107.dat",
+          "prefix": "UEsHCDK/KfQFIX8DJBaxCFBLAwQUAAgACAD0pCpAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX3N1YmplY3QxMDcuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAedPwxPDFXXaqV4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/subject106.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACADXpCpAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9zdWJqZWN0MTA2LmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHZj8MTwxV12ogH71m",
+          "size": 168263273,
+          "compressed_size": 68104526,
+          "sha256": "0da1dda3fa56d75d6413fc9198949d3ebc2102d77574cb5fe0739674687609f2",
+          "compressed_sha256": "5008c450ac38389f7b0b285544fb31780ead375861c819881788949c5c22c92b",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject106.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._subject106.dat",
+          "prefix": "UEsHCMIAtmBOMQ8EaX4HClBLAwQUAAgACADXpCpAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX3N1YmplY3QxMDYuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAdmPwxPDFXXaq54D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/subject104.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACACdpCpAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9zdWJqZWN0MTA0LmRhdHV4CwABBPUBAAAEFAAAAFVUDQAH+z4MTwxV12ogH71m",
+          "size": 153227482,
+          "compressed_size": 61698771,
+          "sha256": "7eb272213cbfe11d9e466a2163b6c9c2ed8d2542fc6f08283fd1bf222cac8994",
+          "compressed_sha256": "bd109b0739098607b559aa0c5d45476ebbb185440184596cf57e59ad07fcdfbf",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject104.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._subject104.dat",
+          "prefix": "UEsHCACDIzfTcq0D2hAiCVBLAwQUAAgACACdpCpAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX3N1YmplY3QxMDQuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAf7PgxPDFXXard4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/subject105.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACAC8pCpAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9zdWJqZWN0MTA1LmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHNT8MTwxV12ogH71m",
+          "size": 173773599,
+          "compressed_size": 70886442,
+          "sha256": "7837cfede57fe45ec20d553c6c2b0c498ab324daae23bfd202c0ffea9f71a7f6",
+          "compressed_sha256": "dd45bba7fa0bc8b1259f30aa05b71c2a57ed9d4124ae6ca48a412e73d8a99d44",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject105.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._subject105.dat",
+          "prefix": "UEsHCF+hr/wqpDkEH5NbClBLAwQUAAgACAC8pCpAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX3N1YmplY3QxMDUuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAc1PwxPDFXXasB4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/subject101.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACAAypCpAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9zdWJqZWN0MTAxLmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHMT4MTwxV12ogH71m",
+          "size": 141698539,
+          "compressed_size": 54393129,
+          "sha256": "80b3fffd089c236ae88098df3b906b8d3c67a858023fe4f75045d78612147266",
+          "compressed_sha256": "8b0ffb67cdbb15406fcce1fd80615675f1b57d415611f803109ab64a9098e004",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject101.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._subject101.dat",
+          "prefix": "UEsHCApnKw8p+T0D6yVyCFBLAwQUAAgACAAypCpAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX3N1YmplY3QxMDEuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAcxPgxPDFXXasd4D2s=",
+          "size": 461,
+          "compressed_size": 317,
+          "sha256": "d1e8032953f768ee27a65fb5223c2a4c1ba2a904a1fb726ed7c03e97c36dd884",
+          "compressed_sha256": "655bbf5296bf2ea70fcdb8f7f93a1d37565cbafcf4ec440fd407046baf8d35f1",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGzEwMM4G0kA+41kGooBjSEgQhAXW8QGI76IpYYaKT2RgUErOz9VLLCjISdXzSSzNS84ITi0qy0xOLdbzL0jNC88syYCa1QgkBBgYpBDqcxKLS0qLU1NSEktSlQOCoeqAZjLYMDCIItQVliYWJeaVZOalMiQV5GQWlxgYXGZkYmZhZQsvSy0qzszPCylILMmIFxBIKs1LyUnNTEkFqk7LTC0SYIgXUNQPriwuSc3VdwQalpmcWAJUX6wfklpR4pqSWQKyIl5ACGEZTIKDX1xG3zAU6ihGqMfZ0QIiK417VjKIEb1KjRVEF+obGFgYW5uZJaUYpiSmWAcnpiUWZVq7ObtYOhsYW+q6ODoa6ZqYmVvoOlqYWuoaW7iYOhtZGBsaGJgyAAA="
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/subject102.dat",
+          "prefix": "UEsHCHC31HE9AQAAzQEAAFBLAwQUAAgACABYpCpAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9zdWJqZWN0MTAyLmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHeT4MTw1V12ogH71m",
+          "size": 207349310,
+          "compressed_size": 83937594,
+          "sha256": "468f3c6ba3e6e961f383783665265afbcddbbd33a3a84bba0386b7d0d4e3c632",
+          "compressed_sha256": "f2e7331f842c6e2a8a1bbd4cf37c2e0edace7cfd0c9c4099ee2f3cb2433a378b",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject102.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._subject102.dat",
+          "prefix": "UEsHCOCWjAM6yQAFPuZbDFBLAwQUAAgACABYpCpAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX3N1YmplY3QxMDIuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAd5PgxPDVXXatN4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/subject103.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACAB0pCpAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9zdWJqZWN0MTAzLmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHrD4MTw1V12ogH71m",
+          "size": 117863364,
+          "compressed_size": 47226623,
+          "sha256": "5be64631d085e3efc700728395516da3512ff9de17dab30d253508441a98d3f0",
+          "compressed_sha256": "5027970061fdeb1230330cfec57d6c6f25c100061d8682e3fc586a3b77a095b7",
+          "method": 8,
+          "source": {
+            "dataset": "Protocol/subject103.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._subject103.dat",
+          "prefix": "UEsHCN0MeD7/ntACxHMGB1BLAwQUAAgACAB0pCpAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX3N1YmplY3QxMDMuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAesPgxPDVXXatp4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/Report 2.ipynb",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACABUpRxZAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC9SZXBvcnQgMi5pcHluYnV4CwABBPUBAAAEFAAAAFVUDQAHUSnPZsNb12pRKc9m",
+          "size": 9273862,
+          "compressed_size": 6102585,
+          "sha256": "5eec5801a5c3cf1266f973b10000226767ef7e5de215da232760345a1ecd55ba",
+          "compressed_sha256": "943f413c872a9518d4933b4f0440ddce9a70cc5b9841a6e9ae54af74cacc69b6",
+          "method": 8,
+          "source": {
+            "repository_delta": "scripts/archive-deltas/5eec5801a5c3cf1266f973b10000226767ef7e5de215da232760345a1ecd55ba.json"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/._Report 2.ipynb",
+          "prefix": "UEsHCCVd7wE5Hl0ABoKNAFBLAwQUAAgACABUpRxZAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uX1JlcG9ydCAyLmlweW5idXgLAAEE9QEAAAQUAAAAVVQNAAdRKc9mw1vXatp4D2s=",
+          "size": 712,
+          "compressed_size": 389,
+          "sha256": "81103e99f259889f70b9bbeed6d9e457e7f1aa20aa5fef9af3ac643fb69c2889",
+          "compressed_sha256": "d613c27cd5fbbef29ed54debe8d80d57de802ef56beed720ee1a6e4080eb2b46",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGzEwME0D0kA+0wkGooBjSEgQhAXSwSgBxBvQlLBAxBk8GBj4k/Nz9RILCnJS9XITk3PA0owJQMKUgUETSS61JDElsSTRKtvXxbMkNdclvzwvJz8xJTXFJbEkFaRnKpD4zsCgiltPeEZqUapbUX5uMchtPUDChoFBFKG+sDSxKDGvJDMPaF7j7ZawGbNbnNmmsUszHPm5TJ84v6ODpIKczOISA4OFjMaOR5fFFp1oWsfBBZFiZISqYULTIwzTtIiRKV4gN6OkpMBKXz8nPzkxJyO/uMTKAgj085KS8/PKUotK9PPyS1KT8vOz9WFBUqwflFqQX1SiamRgpA8MncTi1BL9gKL8kvzk/BwkOb3Mgsq8JPsUqDbbkqLS1HiBMBz2QW0pJtMaDu5qNG8zo3n7SqG+gYGFsbWZaVqKmWVqinVwYlpiUaa1q6OxiZOTm6GuiaGzka6Jk6OhrqWLk7muq6ujmYmliYmbuZklAwA="
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/.ipynb_checkpoints/",
+          "prefix": "UEsHCE+oejqFAQAAyAIAAFBLAwQUAAAAAAAsoRxZAAAAAAAAAAAAAAAAQQAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uaXB5bmJfY2hlY2twb2ludHMvdXgLAAEE9QEAAAQUAAAAVVQNAAeFIc9mbLzTZoUhz2Y=",
+          "size": 0,
+          "compressed_size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "compressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "method": 0,
+          "source": {
+            "compressed_base64": ""
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Optional/subject108.dat",
+          "prefix": "UEsDBBQACAAIAMijKkAAAAAAAAAAAAAAAAA8ACAARGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC9EYXRhc2V0L09wdGlvbmFsL3N1YmplY3QxMDguZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAdoPQxPDVXXaiAfvWY=",
+          "size": 85403002,
+          "compressed_size": 33138705,
+          "sha256": "e871b2e5692867f8655b69b769e866927739aa288b9da5cc9a15dc930f154336",
+          "compressed_sha256": "b299218e7acdd2d291551392f226612fe78cc2aa244572c94f5d3df9afd10775",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject108.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Optional/._subject108.dat",
+          "prefix": "UEsHCEL+ZToRqPkBeiUXBVBLAwQUAAgACADIoypAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC8uX3N1YmplY3QxMDguZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAdoPQxPDVXXat94D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Optional/subject109.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACADZoypAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC9zdWJqZWN0MTA5LmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHiz0MTw1V12ogH71m",
+          "size": 90594049,
+          "compressed_size": 35623789,
+          "sha256": "a6a8f7521d63fe80bd7f203c5ee1256a2bc8b3772f028ae767256ec1d6a93930",
+          "compressed_sha256": "09fbf0cf1c8f48e5587191c60482168083367e07cfcb31618342da1dfdaa66be",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject109.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Optional/._subject109.dat",
+          "prefix": "UEsHCDQsUpptkx8CAVtmBVBLAwQUAAgACADZoypAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC8uX3N1YmplY3QxMDkuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAeLPQxPDVXXauR4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Optional/subject106.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACAC1oypAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC9zdWJqZWN0MTA2LmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHRj0MTw1V12ogH71m",
+          "size": 60905306,
+          "compressed_size": 23716754,
+          "sha256": "50882fc519f01e8fe200a5a4373daff443e88624d7e8a2d31d759569823fb491",
+          "compressed_sha256": "426d26c6e198448225575e4cb8e541036343d50e6a7758fd0717c98a802d6e43",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject106.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Optional/._subject106.dat",
+          "prefix": "UEsHCLoSzduS42kBWlehA1BLAwQUAAgACAC1oypAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC8uX3N1YmplY3QxMDYuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAdGPQxPDVXXaud4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Optional/subject105.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACACkoypAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC9zdWJqZWN0MTA1LmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHJT0MTw1V12ogH71m",
+          "size": 72521536,
+          "compressed_size": 27931294,
+          "sha256": "a7c4ccd8d7e8fe21abad8c111229649ec10ca9b353cc29fcc4986c2243301adc",
+          "compressed_sha256": "b0386c6e929740b3e218e3811553e9698cd60fd81a1404edf9d10315e05a7c53",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject105.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Optional/._subject105.dat",
+          "prefix": "UEsHCD0+IGGeMqoBQJdSBFBLAwQUAAgACACkoypAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC8uX3N1YmplY3QxMDUuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAclPQxPDVXXaut4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Optional/subject101.dat",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACACToypAAAAAAAAAAAAAAAAAPAAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC9zdWJqZWN0MTAxLmRhdHV4CwABBPUBAAAEFAAAAFVUDQAHBj0MTw1V12ogH71m",
+          "size": 121246257,
+          "compressed_size": 45222528,
+          "sha256": "a8b71371406001ae563acad1d7d946ceacd0afeb51b97bfb9a9cbad95c78e52c",
+          "compressed_sha256": "74ebb44d4998d61208290787e1c14ec9aa83a2f1dc56c16d89a561c1060d323b",
+          "method": 8,
+          "source": {
+            "dataset": "Optional/subject101.dat"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Optional/._subject101.dat",
+          "prefix": "UEsHCAGr6JWACrICMRI6B1BLAwQUAAgACACToypAAAAAAAAAAAAAAAAARwAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC8uX3N1YmplY3QxMDEuZGF0dXgLAAEE9QEAAAQUAAAAVVQNAAcGPQxPDVXXavF4D2s=",
+          "size": 268,
+          "compressed_size": 176,
+          "sha256": "c29dfea74944f81ea0bed38e842402d78ff45da3ccc3211597748fabd3ebfc21",
+          "compressed_sha256": "e104722e8735c2fddc4b4b3ba1dceb340a3f9318a60a76ebe4ee17df6d2a8123",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxLSAG8hl5GIgCjiEhQRAWWMcBIPZBU8IEFRdgYJBKzs/VSywoyEnVy0ksLiktTk1JSSxJVQ4Ihqq9AMQ2DAyiCHWFpYlFiXklmXmpDDxcrckgRfXa8rIgulDfwMDC2NrMLCnFMCUxxTo4MS2xKNPazdnF0tnA2FLXxdHRSNfEzNxC19HC1FLX2MLF1NnIwtjQwMCUAQA="
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/.ipynb_checkpoints/237779_DSRM Report 2-checkpoint.ipynb",
+          "prefix": "UEsHCDWtgpOwAAAADAEAAFBLAwQUAAgACAB2KY9VAAAAAAAAAAAAAAAAXQAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC8uaXB5bmJfY2hlY2twb2ludHMvMjM3Nzc5X0RTUk0gUmVwb3J0IDItY2hlY2twb2ludC5pcHluYnV4CwABBPUBAAAEFAAAAFVUDQAHIUqaYyFKmmMgH71m",
+          "size": 54486,
+          "compressed_size": 11268,
+          "sha256": "591ecc1b8f6a6d31da9b2e5d52a2ae0c80ff566b1647592f01fa6b01115bcff3",
+          "compressed_sha256": "707051cba19ed40537352fff96b55b9410ae96b5fad9a0cd26683c5022e45bd8",
+          "method": 8,
+          "source": {
+            "repository_file": "archive-files/outer/Data Science Research Method/Dataset/.ipynb_checkpoints/237779_DSRM Report 2-checkpoint.ipynb"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/.ipynb_checkpoints/._237779_DSRM Report 2-checkpoint.ipynb",
+          "prefix": "UEsHCOHVmsEELAAA1tQAAFBLAwQUAAgACAB2KY9VAAAAAAAAAAAAAAAAaAAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC8uaXB5bmJfY2hlY2twb2ludHMvLl8yMzc3NzlfRFNSTSBSZXBvcnQgMi1jaGVja3BvaW50LmlweW5idXgLAAEE9QEAAAQUAAAAVVQNAAchSppjIUqaY/F4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "6cf1ce945e9156164fe79a792adad14fb657ad3a3e94db690bf9fc2a6ef39b36",
+          "compressed_sha256": "0f0ad6ac33a8dcb016344fa357c9cf241d4a74d15856603a38587915f3b6c67b",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpaUYpiSmGIdnJiWWJRp7ebsYulsYGyp6+LoaKRrYmZuoetoYWqpa2zhYupsZGFsaGBgygAA"
+          }
+        },
+        {
+          "name": "Data Science Research Method/Dataset/Protocol/.ipynb_checkpoints/Report 2-checkpoint.ipynb",
+          "prefix": "UEsHCOvsMEOHAAAA1AAAAFBLAwQUAAgACAAsoRxZAAAAAAAAAAAAAAAAWgAgAERhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uaXB5bmJfY2hlY2twb2ludHMvUmVwb3J0IDItY2hlY2twb2ludC5pcHluYnV4CwABBPUBAAAEFAAAAFVUDQAHhSHPZoUhz2aFIc9m",
+          "size": 9276301,
+          "compressed_size": 6101657,
+          "sha256": "68cb194eaa8a172595e552c2dd9738631e7420a9880cc611da01572d11b513d7",
+          "compressed_sha256": "b46e23e7e1346269718cffe90ec2a884abdd005b42ba0a10706dd4cda9b2ac4a",
+          "method": 8,
+          "source": {
+            "repository_delta": "scripts/archive-deltas/68cb194eaa8a172595e552c2dd9738631e7420a9880cc611da01572d11b513d7.json"
+          }
+        },
+        {
+          "name": "__MACOSX/Data Science Research Method/Dataset/Protocol/.ipynb_checkpoints/._Report 2-checkpoint.ipynb",
+          "prefix": "UEsHCMW6r2OZGl0AjYuNAFBLAwQUAAgACAAsoRxZAAAAAAAAAAAAAAAAZQAgAF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uaXB5bmJfY2hlY2twb2ludHMvLl9SZXBvcnQgMi1jaGVja3BvaW50LmlweW5idXgLAAEE9QEAAAQUAAAAVVQNAAeFIc9mhSHPZvF4D2s=",
+          "size": 212,
+          "compressed_size": 135,
+          "sha256": "d9e5f74372fe95bb84319d62699e1e1e03df9c6a4d2f62ca225807b5fd0d77da",
+          "compressed_sha256": "64bc27c0cd3db61c53b51661d14b2867ab8f3955a54fc161ee33b5dcff94fa08",
+          "method": 8,
+          "source": {
+            "compressed_base64": "Y2AVY2dgYmDwTUxW8A9WiFCAApAYAycQGwHxIiAG8a8wEAUcQ0KCoEyQjhlAbIOmhBEhLpqcn6uXWFCQk6pXWJpYlJhXkpmXylCob2BgYWxtZpqWYmaZmmIdnJiWWJRp7epobOLk5Gaoa2LobKRr4uRoqGvp4mSu6+rqaGZiaWLiZm5myQAA"
+          }
+        }
+      ],
+      "tail": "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GAAAAAAAAAAAAICBtUMbUV9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC8uX3N1YmplY3QxMDUuZGF0dXgLAAEE9QEAAAQUAAAAVVQFAAElPQxPUEsBAhQDFAAIAAgAk6MqQAGr6JWACrICMRI6BzwAGAAAAAAAAAAAAICB0UQbUURhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9PcHRpb25hbC9zdWJqZWN0MTAxLmRhdHV4CwABBPUBAAAEFAAAAFVUBQABBj0MT1BLAQIUAxQACAAIAJOjKkA1rYKTsAAAAAwBAABHABgAAAAAAAAAAACAgdtPzVNfX01BQ09TWC9EYXRhIFNjaWVuY2UgUmVzZWFyY2ggTWV0aG9kL0RhdGFzZXQvT3B0aW9uYWwvLl9zdWJqZWN0MTAxLmRhdHV4CwABBPUBAAAEFAAAAFVUBQABBj0MT1BLAQIUAxQACAAIAHYpj1Xh1ZrBBCwAANbUAABdABgAAAAAAAAAAADtgSBRzVNEYXRhIFNjaWVuY2UgUmVzZWFyY2ggTWV0aG9kL0RhdGFzZXQvLmlweW5iX2NoZWNrcG9pbnRzLzIzNzc3OV9EU1JNIFJlcG9ydCAyLWNoZWNrcG9pbnQuaXB5bmJ1eAsAAQT1AQAABBQAAABVVAUAASFKmmNQSwECFAMUAAgACAB2KY9V6+wwQ4cAAADUAAAAaAAYAAAAAAAAAAAA7YHPfc1TX19NQUNPU1gvRGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC9EYXRhc2V0Ly5pcHluYl9jaGVja3BvaW50cy8uXzIzNzc3OV9EU1JNIFJlcG9ydCAyLWNoZWNrcG9pbnQuaXB5bmJ1eAsAAQT1AQAABBQAAABVVAUAASFKmmNQSwECFAMUAAgACAAsoRxZxbqvY5kaXQCNi40AWgAYAAAAAAAAAAAApIEMf81TRGF0YSBTY2llbmNlIFJlc2VhcmNoIE1ldGhvZC9EYXRhc2V0L1Byb3RvY29sLy5pcHluYl9jaGVja3BvaW50cy9SZXBvcnQgMi1jaGVja3BvaW50LmlweW5idXgLAAEE9QEAAAQUAAAAVVQFAAGFIc9mUEsBAhQDFAAIAAgALKEcWX8eM66HAAAA1AAAAGUAGAAAAAAAAAAAAKSBTZoqVF9fTUFDT1NYL0RhdGEgU2NpZW5jZSBSZXNlYXJjaCBNZXRob2QvRGF0YXNldC9Qcm90b2NvbC8uaXB5bmJfY2hlY2twb2ludHMvLl9SZXBvcnQgMi1jaGVja3BvaW50LmlweW5idXgLAAEE9QEAAAQUAAAAVVQFAAGFIc9mUEsFBgAAAABFAEUAriMAAIebKlQAAA=="
+    }
+  }
+}

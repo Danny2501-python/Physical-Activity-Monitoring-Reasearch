@@ -4,7 +4,6 @@ on:
     branches: [main]
     paths:
       - scripts/research-archive-recipe.json
-      - scripts/rebuild_research_archive.py
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,4 +25,3 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/rebuild_research_archive.py --work-dir "$RUNNER_TEMP/research-archive" --publish --repository "$GITHUB_REPOSITORY" --target "$GITHUB_SHA"
-

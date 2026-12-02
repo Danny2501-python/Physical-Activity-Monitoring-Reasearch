@@ -2,7 +2,9 @@
 
 The complete original archive is published as a GitHub Release asset.
 
-[Download Data Science Research Method.zip](https://github.com/Danny2501-python/Physical-Activity-Monitoring-Reasearch/releases/download/research-method-cff08cbf5964/Data%20Science%20Research%20Method.zip)
+[Download Data Science Research Method.zip](https://github.com/Danny2501-python/Physical-Activity-Monitoring-Reasearch/releases/download/research-method-cff08cbf5964/Data.Science.Research.Method.zip)
+
+GitHub normalizes the download filename to `Data.Science.Research.Method.zip`. Its bytes match the original `Data Science Research Method.zip`.
 
 Original archive SHA-256
 

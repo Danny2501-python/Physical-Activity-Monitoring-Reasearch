@@ -183,7 +183,7 @@ def publish(archive, spec, repository, target_commit, work):
     upload_base = release['upload_url'].split('{', 1)[0]
     for path in [archive, checksum]:
         expected = 'sha256:' + digest(path)
-        existing = next((asset for asset in release['assets'] if asset['name'] == path.name), None)
+        existing = next((asset for asset in release['assets'] if asset['name'] in {path.name, path.name.replace(' ', '.')}), None)
         if existing:
             if existing.get('digest') != expected:
                 raise RuntimeError('Existing asset requires review: ' + path.name)

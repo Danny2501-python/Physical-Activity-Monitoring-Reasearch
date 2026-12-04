@@ -1,4 +1,7 @@
-![Wearable sensor and activity signals on a running track](assets/project-cover.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-cover-motion.webp">
+  <img src="assets/project-cover.webp" alt="Wearable sensor and activity signals on a running track">
+</picture>
 
 # Physical Activity Monitoring Research
 

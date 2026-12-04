@@ -1,4 +1,4 @@
-![Physical Activity Monitoring Research](assets/research-cover.svg)
+![Wearable sensor and activity signals on a running track](assets/project-cover.webp)
 
 # Physical Activity Monitoring Research
 
